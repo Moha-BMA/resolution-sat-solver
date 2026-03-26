@@ -1,0 +1,7 @@
+c Test file for unsatisfiable formula
+c This represents: (A OR B) AND (NOT A) AND (NOT B)
+c This formula is unsatisfiable (contradiction)
+p cnf 2 3
+1 2 0
+-1 0
+-2 0

@@ -1,0 +1,3 @@
+c Empty formula test case
+c This should be SATISFIABLE (vacuously true)
+p cnf 0 0

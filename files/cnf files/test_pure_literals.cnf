@@ -1,0 +1,6 @@
+c Pure literal test - should be SATISFIABLE
+c Variable 1 appears only positive, variable 2 only negative
+p cnf 3 3
+1 2 3 0
+1 -2 0
+1 3 0
